@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <title>Выбор подписки</title>
+        <meta charset="UTF-8">
+        <!-- Обязательный мета-тег для корректного масштабирования на мобильных устройствах -->
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="/bootstrap-5.3.9-dist/css/bootstrap.css">
+        <link rel="stylesheet" href="/css/subscribe.css">
+    </head>
+    <body>
+        <header class="py-3">
+            <!-- Адаптивная навигация на базе компонентa navbar -->
+            <nav class="navbar navbar-expand-md">
+                <div class="container">
+                    <a class="navbar-brand text-decoration-none fw-bold" href="/index.html">CS2 Stats hub</a>
+                    
+                    <!-- Кнопка-бургер для экранов меньше md (768px) -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Переключить навигацию">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                        <div class="navbar-nav gap-3 gap-md-4 mt-3 mt-md-0">
+                            <a class="nav-link p-0 text-decoration-none" href="/statsvuew.html">статистика</a>
+                            <a class="nav-link p-0 text-decoration-none" href="">о нас</a>
+                            <a class="nav-link p-0 text-decoration-none" href="">лидерборд</a>
+                            <a class="nav-link p-0 text-decoration-none" href="/subscribe.html" style="color: #FF6B00 !important; border-bottom: #FF6B00 1px solid;">тарифы</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="container my-5">
+            <!-- Адаптивные отступы mt-4 mt-md-5 вместо жестких пикселей -->
+            <h1 class="mt-4 mt-md-5 mb-4 mb-md-5">Тарифные планы</h1>
+            
+            <div class="accordion" id="accordionExample">
+                <!-- Тариф 1 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button d-flex align-items-center gap-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            <span>Новичок</span>
+                            <!-- ms-auto прижимает цену вправо, me-3 дает отступ до стрелки -->
+                            <span class="ms-auto me-3 fw-semibold text-nowrap">240 ₽ / мес</span>
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                        <div class="accordion-body d-flex flex-column">
+                            <ol class="mb-0">
+                                <li>Отключение рекламы на сайте</li>
+                                <li>Доступ к просмотру собственного trust factor</li>
+                            </ol>
+                            <button type="button" class="btn btn-primary align-self-stretch align-self-sm-end mt-3" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+                                Перейти к оплате
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Тариф 2 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed d-flex align-items-center gap-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            <span>Профессионал</span>
+                            <span class="ms-auto me-3 fw-semibold text-nowrap">1 240 ₽ / мес</span>
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body d-flex flex-column">
+                            <ol class="mb-0">
+                                <li>Отключение рекламы на сайте</li>
+                                <li>Доступ к просмотру собственного trust factor</li>
+                                <li>Доступ к просмотру trust factor'a других игроков</li>
+                            </ol>
+                            <button type="button" class="btn btn-primary align-self-stretch align-self-sm-end mt-3" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+                                Перейти к оплате
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Тариф 3 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed d-flex align-items-center gap-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            <span>Киберкотлета</span>
+                            <span class="ms-auto me-3 fw-semibold text-nowrap">6 240 ₽ / мес</span>
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body d-flex flex-column">
+                            <ol class="mb-0">
+                                <li>Отключение рекламы на сайте</li>
+                                <li>Доступ к просмотру собственного trust factor</li>
+                                <li>Доступ к просмотру trust factor'a других игроков</li>
+                                <li>Доступ к закрытому discord каналу для поиска тренеров и команды</li>
+                            </ol>
+                            <button type="button" class="btn btn-primary align-self-stretch align-self-sm-end mt-3" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+                                Перейти к оплате
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Модальное окно оплаты (вынесено за пределы аккордеона для чистоты верстки) -->
+            <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="staticBackdropLabel">Оплата подписки</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                        </div>
+                        <div class="modal-footer flex-column gap-2">
+                            <button type="button" id="sbpBtn" class="modal_btn w-100" data-bs-dismiss="modal">СБП</button>
+                            <button type="button" id="successBtn" class="modal_btn w-100">Банковская карта</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Контейнер уведомлений (Toasts) -->
+            <div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3">
+                <div id="successToast" class="toast align-items-center text-bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="3000">
+                    <div class="d-flex">
+                        <div class="toast-body">
+                            Успех!
+                        </div>
+                        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Закрыть"></button>
+                    </div>
+                </div>
+
+                <div id="errorToast" class="toast align-items-center text-bg-danger border-0" role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="4000">
+                    <div class="d-flex">
+                        <div class="toast-body">
+                            Ошибка при оплате через СБП. Попробуйте ещё раз.
+                        </div>
+                        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Закрыть"></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Блок описания: fs-4 (адаптивный размер вместо жестких 30px) -->
+            <section class="mt-5 pt-md-5">
+                <h2 class="h1 mb-4">Зачем нужна подписка?</h2>
+                <p class="fs-4 lh-base">
+                    Вполне возможно, что на начальных этапах у сайта не будет рекламных контрактов, поэтому чтобы хоть как-то монетизировать данный проект вводится необязательная подписка, которая лишь расширяет основной функционал сайта.
+                </p>
+            </section>
+        </main>
+
+        <!-- Адаптивный подвал на базе сетки row / col -->
+        <footer class="container mt-5 pt-5 pb-4">
+            <div class="row gy-4 justify-content-between">
+                <div class="col-12 col-md-4">
+                    <p class="mb-2" style="color: #868686 !important;">CS2 Stats hub</p>
+                    <p class="mb-1" style="color: #434343 !important;">ИНН 00000000000</p>
+                    <p class="mb-0" style="color: #434343 !important;">ОГРН 0000000000000</p>
+                </div>
+                
+                <div class="col-12 col-sm-6 col-md-4 d-flex flex-column gap-2">
+                    <a class="text-decoration-none" href="/statsvuew.html" style="color: #868686 !important;">статистика</a>
+                    <a class="text-decoration-none" href="" style="color: #868686 !important;">лидерборд</a>
+                    <a class="text-decoration-none" href="/subscribe.html" style="color: #868686 !important;">подписка</a>
+                </div>
+                
+                <div class="col-12 col-sm-6 col-md-4 d-flex flex-column gap-2">
+                    <a class="text-decoration-none" href="" style="color: #868686 !important;">политика конфиденциальности</a>
+                    <a class="text-decoration-none" href="" style="color: #868686 !important;">лицензионное соглашение</a>
+                    <a class="text-decoration-none" href="" style="color: #868686 !important;">правила проекта</a>
+                </div>
+            </div>
+
+            <!-- Вместо margin-left: 280px используется сетка со смещением или центрирование -->
+            <div class="row mt-5">
+                <div class="col-12 col-lg-8 offset-lg-3">
+                    <p class="subscribe fs-4 mb-0" style="color: #868686 !important;">designed by Иван Бурчевский</p>
+                </div>
+            </div>
+        </footer>
+        
+        <script src="/bootstrap-5.3.9-dist/js/bootstrap.min.js"></script>
+        <script>
+            const modalEl = document.getElementById('staticBackdrop');
+            const sbpBtn = document.getElementById('sbpBtn');
+            const saveAndCloseBtn = document.getElementById('successBtn');
+            const successToastEl = document.getElementById('successToast');
+            const errorToastEl = document.getElementById('errorToast');
+
+            let pendingToast = null;
+
+            sbpBtn.addEventListener('click', () => {
+                pendingToast = 'error';
+                const modalInstance = bootstrap.Modal.getOrCreateInstance(modalEl);
+                modalInstance.hide();
+            });
+
+            saveAndCloseBtn.addEventListener('click', () => {
+                pendingToast = 'success';
+                const modalInstance = bootstrap.Modal.getOrCreateInstance(modalEl);
+                modalInstance.hide();
+            });
+
+            modalEl.addEventListener('hidden.bs.modal', () => {
+                if (!pendingToast) return;
+
+                const targetToastEl = pendingToast === 'error' ? errorToastEl : successToastEl;
+                pendingToast = null;
+
+                const toastInstance = bootstrap.Toast.getOrCreateInstance(targetToastEl);
+                toastInstance.show();
+            });
+        </script>
+    </body>
+</html>
